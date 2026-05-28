@@ -1,0 +1,11 @@
+.DS_Store
+*.log
+
+# Go build/test artifacts
+bin/
+dist/
+*.test
+coverage.out
+
+# Local configuration
+config.yaml

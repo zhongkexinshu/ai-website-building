@@ -1,0 +1,11 @@
+server:
+  port: 8083
+
+llm:
+  endpoint: https://your-llm-endpoint.example.com/v1
+  api_key: YOUR_SECRET_HERE
+  model: YOUR_MODEL_ID
+
+database:
+  driver: postgres
+  dsn: postgres://user:password@127.0.0.1:5432/app?sslmode=disable
